@@ -14,13 +14,13 @@
 
 Hi, I'm **Filippo**, a CS graduate pursuing a Master's in **Artificial Intelligence** at the **University of Trento**. I like building things that are fast, correct, and close to the metal.
 
-- 🦀 Building **[Kindle](https://github.com/xupremix/kindle)**, a Rust deep learning framework where tensor shapes live in the type system.
+- 🦀 Building **[Incin](https://github.com/xupremix/incin)**, a Rust deep learning framework where tensor shapes live in the type system.
 - 🧠 Working across the ML stack: **PyTorch**, **vLLM**, **Ollama**, **Hugging Face**, **CUDA**, **C++**, **Rust**.
 - 🔧 Into systems programming, LLM inference, and type-driven design.
 
 ---
 
-### [Kindle](https://github.com/xupremix/kindle)
+### [Incin](https://github.com/xupremix/incin)
 
 A deep learning framework for Rust where tensor shapes are part of the type signature. If dimensions don't match, `cargo check` fails. No runtime panics, no silent bugs mid-training.
 
@@ -28,7 +28,7 @@ A deep learning framework for Rust where tensor shapes are part of the type sign
 | :---: | :--- |
 | 🛡️ **Compile-Time Shapes** | Tensor dimensions tracked as generic type parameters via `s![]`. Mismatches = compiler error => no more runtime surprises. |
 | ⚡ **Zero-Copy ONNX** | Imports ONNX models directly into fully-typed Rust module structs with `import_model!`. No need to manually define layers, just import the model and start using it. |
-| 💻 **Multi-Backend** | Direct support for CPU, CUDA, Metal, and WGPU backends. Real-time TUI telemetry via `kindle-viz`. |
+| 💻 **Multi-Backend** | Direct support for CPU, CUDA, Metal, and WGPU backends. Real-time TUI telemetry via `incin-viz`. |
 | 📦 **Macro DSL** | Provides ergonimic features like pytorch-like indexing with `idx![]`, automatic module declaration with `#[module]` and much more. |
 | 🔌 **LSP** | Ships with a custom language server that provides real-time shape inference hints and inline diagnostics directly in your favourite editor. |
 
