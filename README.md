@@ -1,73 +1,95 @@
-
-<h1 align="center">👇 Hello, wecome to my profile 👇</h1>
-
-###
-
-<h2 align="center">About Me</h2>
-
-###
-
-<p align="center">I'm Filippo Lollato, IT<br><br>I'm currently studying CS at the University of Trento.<br><br>Interests:<br>- AI / ML<br>- Desktop apps<br><br>Currently building a desktop app to graphically build a neural networks <br>using components and test it on a given dataset</p>
-
-###
-
-<h2 align="center">Languages | Tools</h2>
-
-###
-
 <div align="center">
-  <img src="https://cdn.simpleicons.org/rust/000000" height="40" alt="rust logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=pytorch" height="40" alt="pytorch logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="jupyter logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tensorflow" height="40" alt="tensorflow logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="bash logo"  />
+  <img src="header.svg?v=19" width="100%" alt="Header Banner" />
 </div>
 
-###
+<p align="center">
+  <img src="https://img.shields.io/badge/MS_in_AI-University_of_Trento-7c3aed?style=flat-square&logo=academia&logoColor=white" alt="MS in AI · UniTrento" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Rust-Systems_%26_ML-b7410e?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+</p>
 
-<h2 align="center">Stats</h2>
+---
 
-###
+### About
+
+Hi, I'm **Filippo**, a CS graduate pursuing a Master's in **Artificial Intelligence** at the **University of Trento**. I like building things that are fast, correct, and close to the metal.
+
+- 🦀 Building **[Kindle](https://github.com/xupremix/kindle)**, a Rust deep learning framework where tensor shapes live in the type system.
+- 🧠 Working across the ML stack: **PyTorch**, **vLLM**, **Ollama**, **Hugging Face**, **CUDA**, **C++**, **Rust**.
+- 🔧 Into systems programming, LLM inference, and type-driven design.
+
+---
+
+### [Kindle](https://github.com/xupremix/kindle)
+
+A deep learning framework for Rust where tensor shapes are part of the type signature. If dimensions don't match, `cargo check` fails. No runtime panics, no silent bugs mid-training.
+
+| Feature | Description |
+| :---: | :--- |
+| 🛡️ **Compile-Time Shapes** | Tensor dimensions tracked as generic type parameters via `s![]`. Mismatches = compiler error => no more runtime surprises. |
+| ⚡ **Zero-Copy ONNX** | Imports ONNX models directly into fully-typed Rust module structs with `import_model!`. No need to manually define layers, just import the model and start using it. |
+| 💻 **Multi-Backend** | Direct support for CPU, CUDA, Metal, and WGPU backends. Real-time TUI telemetry via `kindle-viz`. |
+| 📦 **Macro DSL** | Provides ergonimic features like pytorch-like indexing with `idx![]`, automatic module declaration with `#[module]` and much more. |
+| 🔌 **LSP** | Ships with a custom language server that provides real-time shape inference hints and inline diagnostics directly in your favourite editor. |
+
+
+---
+
+### Tech & Ecosystem
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=xupremix&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+
+**Languages**
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=rust,py,cpp,c,java,bash&theme=dark" alt="Languages" /></a>
+
+**AI & Machine Learning**
+
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+&nbsp;<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+&nbsp;<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+&nbsp;<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+&nbsp;<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+&nbsp;<img src="https://img.shields.io/badge/vLLM-1A1D20?style=flat-square&logo=python&logoColor=4B8BBE" alt="vLLM" />
+&nbsp;<img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA" />
+
+**Tools & Infrastructure**
+
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=linux,git,docker,neovim,vscode&theme=dark" alt="Tools" /></a>
+
 </div>
 
-###
+---
 
-<h2 align="center">Contacts</h2>
+### Stats
 
-###
+<table align="center"><tr>
+<td>
+  <img src="https://github-readme-stats.vercel.app/api?username=xupremix&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="xupremix GitHub stats" />
+</td>
+<td>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xupremix&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="xupremix Top Languages" />
+</td>
+</tr></table>
 
-<div align="center">
+---
+
+### Contact
+
+<p align="center">
   <a href="https://www.linkedin.com/in/filippo-lollato-a36797227/?originalSubdomain=it" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" alt="LinkedIn" />
   </a>
+  &nbsp;
   <a href="https://discordapp.com/users/xupremix" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=5865F2" alt="Discord" />
   </a>
-  <a href="mailto:lollatofilippo@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-  </a>
+  &nbsp;
   <a href="https://t.me/lolfilippo" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="52" height="40" alt="telegram logo"  />
+    <img src="https://img.shields.io/badge/Telegram-24A1DE?style=for-the-badge&logo=telegram&logoColor=white&labelColor=24A1DE" alt="Telegram" />
   </a>
-</div>
-
-###
+  &nbsp;
+  <a href="mailto:lollatofilippo@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" alt="Gmail" />
+  </a>
+</p>
