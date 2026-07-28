@@ -12,11 +12,11 @@
 
 ### About
 
-Hi, I'm **Filippo**, a CS graduate pursuing a Master's in **Artificial Intelligence** at the **University of Trento**. I like building things that are fast, correct, and close to the metal.
+Hi, I'm **Filippo**, a CS graduate pursuing a Master's in **Artificial Intelligence** at the **University of Trento**. Here are some of the things I'm currently working on / looking into:
 
 - 🦀 Building **[Incin](https://github.com/xupremix/incin)**, a Rust deep learning framework where tensor shapes live in the type system.
 - 🧠 Working across the ML stack: **PyTorch**, **vLLM**, **Ollama**, **Hugging Face**, **CUDA**, **C++**, **Rust**.
-- 🔧 Into systems programming, LLM inference, and type-driven design.
+- 🔧 Into systems programming, LLM inference, AI system design.
 
 ---
 
