@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://filippo.lollato.dev">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://filippo.lollato.dev/gh/hero-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://filippo.lollato.dev/gh/hero-light.svg" />
-      <img src="https://filippo.lollato.dev/gh/hero-dark.svg" width="100%" alt="Filippo Lollato · AI Systems MSc & Teaching Assistant at UniTrento" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://filippo.lollato.dev/gh/hero-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://filippo.lollato.dev/gh/hero-light.svg?v=2" />
+      <img src="https://filippo.lollato.dev/gh/hero-dark.svg?v=2" width="100%" alt="Filippo Lollato · AI Systems MSc & Teaching Assistant at UniTrento" />
     </picture>
   </a>
 </div>
@@ -23,9 +23,9 @@
 <div align="center">
   <a href="https://github.com/xupremix/incin">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://filippo.lollato.dev/gh/incin-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://filippo.lollato.dev/gh/incin-light.svg" />
-      <img src="https://filippo.lollato.dev/gh/incin-dark.svg" width="100%" alt="incin compile-time tensor shape verification in Rust on CUDA" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://filippo.lollato.dev/gh/incin-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://filippo.lollato.dev/gh/incin-light.svg?v=2" />
+      <img src="https://filippo.lollato.dev/gh/incin-dark.svg?v=2" width="100%" alt="incin compile-time tensor shape verification in Rust on CUDA" />
     </picture>
   </a>
 </div>
@@ -35,9 +35,9 @@
 <div align="center">
   <a href="https://github.com/ale-bena/asa-autobots">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://filippo.lollato.dev/gh/asa-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://filippo.lollato.dev/gh/asa-light.svg" />
-      <img src="https://filippo.lollato.dev/gh/asa-dark.svg" width="100%" alt="ASA Autobots cooperative BDI + Llama 3.3 70B + PDDL system" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://filippo.lollato.dev/gh/asa-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://filippo.lollato.dev/gh/asa-light.svg?v=2" />
+      <img src="https://filippo.lollato.dev/gh/asa-dark.svg?v=2" width="100%" alt="ASA Autobots cooperative BDI + Llama 3.3 70B + PDDL system" />
     </picture>
   </a>
 </div>
@@ -55,9 +55,9 @@
 <div align="center">
   <a href="https://github.com/xupremix/mot-benchmark">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://filippo.lollato.dev/gh/mot-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://filippo.lollato.dev/gh/mot-light.svg" />
-      <img src="https://filippo.lollato.dev/gh/mot-dark.svg" width="100%" alt="MOT Benchmark TrackEval HOTA comparison across MOT15, MOT17, MOT20" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://filippo.lollato.dev/gh/mot-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://filippo.lollato.dev/gh/mot-light.svg?v=2" />
+      <img src="https://filippo.lollato.dev/gh/mot-dark.svg?v=2" width="100%" alt="MOT Benchmark TrackEval HOTA comparison across MOT15, MOT17, MOT20" />
     </picture>
   </a>
 </div>
@@ -78,9 +78,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://filippo.lollato.dev/gh/stack-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://filippo.lollato.dev/gh/stack-light.svg" />
-    <img src="https://filippo.lollato.dev/gh/stack-dark.svg" width="100%" alt="Technical stack and toolkit" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://filippo.lollato.dev/gh/stack-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://filippo.lollato.dev/gh/stack-light.svg?v=2" />
+    <img src="https://filippo.lollato.dev/gh/stack-dark.svg?v=2" width="100%" alt="Technical stack and toolkit" />
   </picture>
 </div>
 
