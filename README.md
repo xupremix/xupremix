@@ -1,95 +1,91 @@
 <div align="center">
-  <img src="header.svg?v=19" width="100%" alt="Header Banner" />
+  <a href="https://filippo.lollato.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://filippo.lollato.dev/gh/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://filippo.lollato.dev/gh/hero-light.svg" />
+      <img src="https://filippo.lollato.dev/gh/hero-dark.svg" width="100%" alt="Filippo Lollato · AI Systems MSc & Teaching Assistant at UniTrento" />
+    </picture>
+  </a>
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/MS_in_AI-University_of_Trento-7c3aed?style=flat-square&logo=academia&logoColor=white" alt="MS in AI · UniTrento" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Rust-Systems_%26_ML-b7410e?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <a href="https://filippo.lollato.dev">filippo.lollato.dev</a> ·
+  <a href="mailto:contact@lollato.dev">contact@lollato.dev</a> ·
+  <a href="https://www.linkedin.com/in/filippo-lollato-a36797227/">LinkedIn</a>
 </p>
 
----
+<p align="center">
+  <sub>Open to work contracts (including part-time), curricular or extracurricular internships, and Master's thesis collaborations, preferably in the AI sector.</sub>
+</p>
 
-### About
-
-Hi, I'm **Filippo**, a CS graduate pursuing a Master's in **Artificial Intelligence** at the **University of Trento**. Here are some of the things I'm currently working on / looking into:
-
-- 🦀 Building **[Incin](https://github.com/xupremix/incin)**, a Rust deep learning framework where tensor shapes live in the type system.
-- 🧠 Working across the ML stack: **PyTorch**, **vLLM**, **Ollama**, **Hugging Face**, **CUDA**, **C++**, **Rust**.
-- 🔧 Into systems programming, LLM inference, AI system design.
-
----
-
-### [Incin](https://github.com/xupremix/incin)
-
-A deep learning framework for Rust where tensor shapes are part of the type signature. If dimensions don't match, `cargo check` fails. No runtime panics, no silent bugs mid-training.
-
-| Feature | Description |
-| :---: | :--- |
-| 🛡️ **Compile-Time Shapes** | Tensor dimensions tracked as generic type parameters via `s![]`. Mismatches = compiler error => no more runtime surprises. |
-| ⚡ **Zero-Copy ONNX** | Imports ONNX models directly into fully-typed Rust module structs with `import_model!`. No need to manually define layers, just import the model and start using it. |
-| 💻 **Multi-Backend** | Direct support for CPU, CUDA, Metal, and WGPU backends. Real-time TUI telemetry via `incin-viz`. |
-| 📦 **Macro DSL** | Provides ergonimic features like pytorch-like indexing with `idx![]`, automatic module declaration with `#[module]` and much more. |
-| 🔌 **LSP** | Ships with a custom language server that provides real-time shape inference hints and inline diagnostics directly in your favourite editor. |
-
-
----
-
-### Tech & Ecosystem
+<br />
 
 <div align="center">
-
-**Languages**
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=rust,py,cpp,c,java,bash&theme=dark" alt="Languages" /></a>
-
-**AI & Machine Learning**
-
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-&nbsp;<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-&nbsp;<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-&nbsp;<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-&nbsp;<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-&nbsp;<img src="https://img.shields.io/badge/vLLM-1A1D20?style=flat-square&logo=python&logoColor=4B8BBE" alt="vLLM" />
-&nbsp;<img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA" />
-
-**Tools & Infrastructure**
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=linux,git,docker,neovim,vscode&theme=dark" alt="Tools" /></a>
-
+  <a href="https://github.com/xupremix/incin">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://filippo.lollato.dev/gh/incin-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://filippo.lollato.dev/gh/incin-light.svg" />
+      <img src="https://filippo.lollato.dev/gh/incin-dark.svg" width="100%" alt="incin compile-time tensor shape verification in Rust on CUDA" />
+    </picture>
+  </a>
 </div>
 
----
+<br />
 
-### Stats
+<div align="center">
+  <a href="https://github.com/ale-bena/asa-autobots">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://filippo.lollato.dev/gh/asa-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://filippo.lollato.dev/gh/asa-light.svg" />
+      <img src="https://filippo.lollato.dev/gh/asa-dark.svg" width="100%" alt="ASA Autobots cooperative BDI + Llama 3.3 70B + PDDL system" />
+    </picture>
+  </a>
+</div>
 
-<table align="center"><tr>
-<td>
-  <img src="https://github-readme-stats.vercel.app/api?username=xupremix&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="xupremix GitHub stats" />
-</td>
-<td>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xupremix&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="xupremix Top Languages" />
-</td>
-</tr></table>
+<details>
+  <summary>Watch cooperative run (Agent 1 BDI + Agent 2 LLM · real <code>output.mp4</code> clip)</summary>
+  <br />
+  <div align="center">
+    <img src="https://filippo.lollato.dev/gh/asa-demo.webp" width="100%" alt="ASA Autobots real cooperative Deliveroo run" />
+  </div>
+</details>
 
----
+<br />
 
-### Contact
+<div align="center">
+  <a href="https://github.com/xupremix/mot-benchmark">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://filippo.lollato.dev/gh/mot-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://filippo.lollato.dev/gh/mot-light.svg" />
+      <img src="https://filippo.lollato.dev/gh/mot-dark.svg" width="100%" alt="MOT Benchmark TrackEval HOTA comparison across MOT15, MOT17, MOT20" />
+    </picture>
+  </a>
+</div>
+
+<details>
+  <summary>Watch MOT20-01 tracking comparison (MARLMOT 42.98 HOTA vs Time-Aware SORT 24.58 HOTA)</summary>
+  <br />
+  <div align="center">
+    <img src="https://filippo.lollato.dev/gh/mot-demo.webp" width="100%" alt="MARLMOT vs Time-Aware SORT side-by-side on MOT20-01" />
+  </div>
+</details>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/filippo-lollato-a36797227/?originalSubdomain=it" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A66C2" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://discordapp.com/users/xupremix" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=5865F2" alt="Discord" />
-  </a>
-  &nbsp;
-  <a href="https://t.me/lolfilippo" target="_blank">
-    <img src="https://img.shields.io/badge/Telegram-24A1DE?style=for-the-badge&logo=telegram&logoColor=white&labelColor=24A1DE" alt="Telegram" />
-  </a>
-  &nbsp;
-  <a href="mailto:lollatofilippo@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" alt="Gmail" />
-  </a>
+  <sub>Also working on <a href="https://github.com/xupremix/evolcpp">evolcpp / incin-cpp</a> (C++20 compile-time tensor checks, in progress) · NLU: Intent &amp; Slot Filling (WIP, on pause).</sub>
+</p>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://filippo.lollato.dev/gh/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://filippo.lollato.dev/gh/stack-light.svg" />
+    <img src="https://filippo.lollato.dev/gh/stack-dark.svg" width="100%" alt="Technical stack and toolkit" />
+  </picture>
+</div>
+
+<br />
+
+<p align="center">
+  <sub>Outside coursework: hand-wired split Dactyl Manuform keyboard (no PCB), local home AI server, and running.</sub>
 </p>
